@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Diautos",
+    "slug": "diautos",
+    "scheme": "diautos",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "plugins": [
+      "expo-router"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tuempresa.diautos"
+    },
+    "android": {
+      "package": "com.tuempresa.diautos",
+      "adaptiveIcon": {
+        "backgroundColor": "#16202B",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "backgroundColor": "#000000"
+  }
+}

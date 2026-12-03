@@ -1,0 +1,5 @@
+.env
+.env.*
+/supabase/
+**/*.test.ts
+server/dev-server.ts
